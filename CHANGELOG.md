@@ -1,6 +1,11 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.4.0, December 2, 2026
+### Changed
+- New, more professional home page: a stronger top section with two phones showing the new app look, a strip of three numbers, three feature sections with real app screens (Add a bill, Settle up, My spending), How it works, languages, pricing, FAQ, a closing Google Play section and a full footer.
+- Wording now matches the app: three ways to split (Equally, Exact amounts, Item by item, all free); friends see the group from a link (they settle in their own UPI app).
+
 ## v0.3.2, December 2, 2026
 ### Changed
 - The Google Play button now says "Get it on Google Play" and links to the Play Store page (no more "Coming soon").

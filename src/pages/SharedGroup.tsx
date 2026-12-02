@@ -46,7 +46,7 @@ export default function SharedGroup({ token }: { token: string }) {
   const header = (
     <header className="top"><div className="wrap">
       <a className="brand" href="/"><img src="/img/icon-192.png" alt="" /><span>{SITE.name}</span></a>
-      <nav className="nav" aria-label="Main"><a className="pill" href="/">Get the app</a></nav>
+      <a className="btn btn-green btn-sm" href="/">Get the app</a>
     </div></header>
   );
   if (state !== 'ok' || !copy) return (<>{header}<main className="share"><div className="wrap">

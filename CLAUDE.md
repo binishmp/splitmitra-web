@@ -1,5 +1,5 @@
 # Rules for every change to this repo
-1. Show designs first, then change code (owner's rule). The approved design is the "Website home page" board on the "Split app demo screens" canvas.
+1. Show designs first, then change code (owner's rule). The approved design is the "Website home page (new design)" board on the "Split app demo screens" canvas (page "Website: new design", Dec 2026).
 2. Every change bumps the version: `npm run bump -- patch|minor|major`, then replace the placeholder line in `CHANGELOG.md`.
 3. Every push to main builds and publishes the site to Firebase Hosting (`.github/workflows/deploy.yml`, free Spark plan, secret FIREBASE_SERVICE_ACCOUNT) and tags the commit `v<version>`, as in Gymography (owner's choice, Dec 2026). So bump the version before every push.
 4. This repo is PUBLIC: never commit secrets (service-account keys, payment keys, .env). Secrets live in GitHub Secrets or the app repo's Worker.
