@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.1.1, December 2, 2026
+### Changed
+- Firebase project set: `splitmitra-77f01` (same project as the Android app). The site's address for now is https://splitmitra-77f01.web.app. The web app settings are in `src/firebaseConfig.ts` (public values).
+
 ## v0.1.0, November 22, 2026
 ### Added
 - Home page from the approved design: hero with phone preview, features, how it works, languages, pricing (Free, Trip Pass ₹49, Pro ₹199), FAQ, closing band and footer.
