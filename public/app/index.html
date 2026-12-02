@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SplitMitra app</title>
+<meta name="description" content="SplitMitra in the browser: split bills with friends, see who owes whom, settle up. The same Google account as the Android app.">
+<meta name="theme-color" content="#1E7F55">
+<!-- any http:// picture or file is fetched over https, so Chrome never calls the page "not secure" (that blocks Install) -->
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" href="/app/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+  html, body, #root { height: 100%; margin: 0; }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Malayalam', 'Noto Sans Tamil', 'Noto Sans Devanagari', sans-serif; background: #E8EFEB; overscroll-behavior-y: none; -webkit-tap-highlight-color: transparent; }
+  #root input, #root textarea { min-width: 0; }
+  #root * { -webkit-font-smoothing: antialiased; }
+  /* feel like the Android app: no scrollbars, no text selection or long-press menus outside text boxes */
+  #root *::-webkit-scrollbar { display: none; } #root * { scrollbar-width: none; }
+  #root { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  #root input, #root textarea { -webkit-user-select: text; user-select: text; }
+  #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #1E7F55; color: #fff;
+    font: 600 15px system-ui, sans-serif; text-align: center; padding: 24px; }
+  #boot img { width: 72px; height: 72px; border-radius: 20px; }
+  #boot p { margin: 0; max-width: 340px; line-height: 1.5; opacity: .85; }
+</style>
+  <script type="module" crossorigin src="/app/assets/index-B3heh3ni.js"></script>
+</head>
+<body>
+<div id="boot"><img src="/app/icon-192.png" alt=""><p>Opening SplitMitra…</p></div>
+<div id="root"></div>
+<noscript>Turn on JavaScript to use the SplitMitra web app.</noscript>
+</body>
+</html>

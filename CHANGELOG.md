@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.2.0, December 2, 2026
+### Changed
+- The web app (PWA) v0.6.0 from the app repo is now in `public/app`: open https://splitmitra-77f01.web.app/app (installable). `/app` without a slash opens it too.
+
 ## v0.1.2, December 2, 2026
 ### Changed
 - Publishing now works like Gymography's website: every push to main checks the version, builds, publishes to Firebase Hosting (free) and tags `v<version>`. It can still be run by hand. Needs the secret `FIREBASE_SERVICE_ACCOUNT` (see README).
