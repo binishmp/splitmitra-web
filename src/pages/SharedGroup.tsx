@@ -96,7 +96,7 @@ export default function SharedGroup({ token }: { token: string }) {
 
     <section className="share-card mint-card">
       <h2>Keep your own groups</h2>
-      <p className="small">Split bills with friends, family and flatmates. Free, no ads, works offline.</p>
+      <p className="small">Split bills with friends, family and flatmates. First group free, no ads, works offline.</p>
       <div className="btns"><a className="btn btn-dark" href={SITE.webAppUrl}>Open web app</a><a className="btn btn-line" href="/">About {SITE.name}</a></div>
     </section>
   </div></main><Footer /></>);

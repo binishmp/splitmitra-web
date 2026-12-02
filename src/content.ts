@@ -4,14 +4,16 @@ export const SITE = {
   playUrl: 'https://play.google.com/store/apps/details?id=com.splitmitra.app',   // Google Play page (the app's package id; it opens once the app is published)
   webAppUrl: '/app',      // the web app (PWA), copied from the app repo into public/app
   supportEmail: '',       // shown in the footer and on the legal pages (empty = hidden)
-  legalUpdated: '22 November 2026',
+  legalUpdated: '3 December 2026',
 };
 
-/** Prices shown on the home page. Pro is not final yet (₹199 or ₹299). */
+/** Prices shown on the home page (decided Dec 2026: no subscriptions). */
 export const PRICES = { tripPass: 49, pro: 199 };
 
 export const FAQS: { q: string; a: string }[] = [
-  { q: 'Is SplitMitra really free?', a: 'Yes. Groups, bills, splitting (including item by item), simplify debts and UPI settle-up are free, with no daily limits and no ads. Trip Pass and Pro only add extras.' },
+  { q: 'Is SplitMitra really free?', a: 'Your first group is free forever, with everything in it: bills, all split types, who pays whom, simplify debts and UPI settle-up. Joining a friend\'s group is always free. No ads, no daily limits.' },
+  { q: 'What is a Trip Pass?', a: 'In groups after your first one, adding bills is still free. When the admin ends the trip, a Trip Pass (₹49 once, for the whole group) shows who pays whom and opens settle-up. Anyone in the group can buy it, and the admin can share the ₹49 as a group bill.' },
+  { q: 'Is there a subscription?', a: 'No. Trip Pass is ₹49 once per group. Pro is ₹199 once and makes every group you make free, for life. Both are paid through Google Play.' },
   { q: 'Does SplitMitra hold my money?', a: 'No. Settle-up opens your own UPI app with the amount filled in. The money goes straight from you to your friend; SplitMitra only records it.' },
   { q: 'Do my friends need the app?', a: 'No. The group admin can share a link. Friends open it in any phone browser to see the bills and their share, with no sign-in.' },
   { q: 'Does it read my SMS or bank account?', a: 'No. SplitMitra stores only what you and your group type in.' },
@@ -37,9 +39,9 @@ export const STEPS: { title: string; text: string }[] = [
   { title: 'Settle up', text: 'Pay with any UPI app or in cash. The group shows "All settled" when everyone is square.' },
 ];
 
-/** Pricing cards. Pro is not final yet (₹199 or ₹299): change PRICES above. */
+/** Pricing cards. Prices are in PRICES above. */
 export const PLANS = {
-  free: ['Unlimited groups and bills', 'Equal, exact and item-by-item splits', 'Simplify debts and UPI settle-up', 'Scan a bill, My spending'],
-  trip: ['Everything in Free', 'Keep bill photos', 'PDF and Excel export', 'Other currencies abroad'],
-  pro: ['Everything in Trip Pass', 'On every group, for life', 'Full charts and history'],
+  free: ['Your first group, with everything in it', 'Join any group for free', 'Add bills in every group, all split types', 'Scan a bill, My spending'],
+  trip: ['For one group, when the trip ends', 'Final who pays whom for everyone', 'Fewest payments and UPI settle-up', 'Share the ₹49 as a group bill'],
+  pro: ['Every group you make, for life', 'No Trip Pass ever', 'Good for flats and families'],
 };

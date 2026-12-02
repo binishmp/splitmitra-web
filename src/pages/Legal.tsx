@@ -48,7 +48,7 @@ function Terms() {
       <li>Do not use the app for anything illegal or to harass others.</li>
     </ul>
     <h2>Paid extras</h2>
-    <p>Trip Pass and Pro are one-time purchases that unlock extra features. Basic splitting stays free. Refunds follow the rules of the store you paid through.</p>
+    <p>Your first group is free. Trip Pass (once per group) and Pro (once, for every group) are one-time purchases through Google Play that unlock who pays whom and settle-up in later groups. Adding bills stays free. Refunds follow the rules of the store you paid through.</p>
     <h2>Changes</h2>
     <p>We may update these terms; the app will ask you to accept important changes. Questions: {contact}.</p>
   </>;

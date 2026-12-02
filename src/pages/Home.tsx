@@ -21,7 +21,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="wrap hero-grid">
           <div className="hero-text">
-            <span className="tag"><i />Free · No ads · No daily limits</span>
+            <span className="tag"><i />First group free · No ads · No subscriptions</span>
             <h1>Split bills<br />with friends.<br /><em>Settle up with UPI.</em></h1>
             <p className="lead">Trips, flats and family expenses in one place. {SITE.name} shows who owes whom, and opens your UPI app with the amount filled in.</p>
             <div className="btns">
@@ -83,10 +83,10 @@ export default function Home() {
 
       <section className="sec mint" id="pricing">
         <div className="wrap">
-          <div className="center-head"><span className="eyebrow">Pricing</span><h2>Free for everyday splitting.</h2><p className="lead">Pay only for extras. One-time prices, no subscriptions.</p></div>
+          <div className="center-head"><span className="eyebrow">Pricing</span><h2>Your first group is free.</h2><p className="lead">After that, pay once per trip or once for life. No subscriptions.</p></div>
           <div className="plans">
             <div className="card plan"><h3>Free</h3><div className="amount">₹0<small> forever</small></div><ul>{PLANS.free.map(x => <li key={x}><Tick />{x}</li>)}</ul></div>
-            <div className="plan dark"><span className="badge">For one trip</span><h3>Trip Pass</h3><div className="amount">₹{PRICES.tripPass}<small> per group</small></div><ul>{PLANS.trip.map(x => <li key={x}><Tick />{x}</li>)}</ul></div>
+            <div className="plan dark"><span className="badge">Once per group</span><h3>Trip Pass</h3><div className="amount">₹{PRICES.tripPass}<small> per group</small></div><ul>{PLANS.trip.map(x => <li key={x}><Tick />{x}</li>)}</ul></div>
             <div className="card plan"><h3>Pro</h3><div className="amount">₹{PRICES.pro}<small> once</small></div><ul>{PLANS.pro.map(x => <li key={x}><Tick />{x}</li>)}</ul></div>
           </div>
         </div>
