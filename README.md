@@ -15,10 +15,15 @@ npm run dev      # http://localhost:5173
 npm run build    # type check + build into dist/
 ```
 
-## Publish (Firebase Hosting)
-1. Put the Firebase project id in `.firebaserc`.
-2. Either publish from your computer: `npx firebase-tools login` once, then `npm run build && npx firebase-tools deploy --only hosting`,
-3. or add the secret `FIREBASE_SERVICE_ACCOUNT` and run **Actions → Publish website** by hand. Pushing never publishes.
+## Publish (Firebase Hosting, free)
+Every push to `main` builds the site, publishes it to Firebase Hosting and tags the commit `v<version>`, as in Gymography.
+Live at https://splitmitra-77f01.web.app (until there is a domain).
+
+One-time setup:
+1. Firebase console (project `splitmitra-77f01`) → **Build › Hosting › Get started** (click through; no commands needed).
+2. ⚙️ Project settings › **Service accounts** › **Generate new private key** (a JSON file).
+3. This repo → **Settings › Secrets and variables › Actions › New repository secret**: name `FIREBASE_SERVICE_ACCOUNT`, value = the whole JSON file. Then delete the file from your phone/computer.
+4. Actions → **Publish website** → Run workflow (or just push).
 
 ## Versions
 Every change: `npm run bump -- patch|minor|major`, then describe it in `CHANGELOG.md`.

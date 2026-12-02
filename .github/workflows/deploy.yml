@@ -1,12 +1,19 @@
 name: Publish website
 
-# Runs ONLY when started by hand (Actions → Publish website → Run workflow). Pushing never runs it.
-# Needs the secret FIREBASE_SERVICE_ACCOUNT (a Firebase service-account JSON key) and the project id in .firebaserc.
+# Every push to main: check the version, build, publish to Firebase Hosting (free Spark plan), tag v<version>.
+# Same as Gymography's website. Needs the secret FIREBASE_SERVICE_ACCOUNT (a service-account JSON key of the
+# splitmitra-77f01 project); the project is read from it. It can also be run by hand (Actions → Publish website).
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # the version tag
+
+concurrency:
+  group: hosting
+  cancel-in-progress: true
 
 jobs:
   publish:
@@ -15,18 +22,31 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - name: Check version has a changelog entry
-        run: node scripts/check-version.cjs
-      - name: Build
-        run: |
-          npm install --no-audit --no-fund
-          npm run build
-      - name: Publish to Firebase Hosting
+          node-version: 22
+          cache: npm
+      - run: node scripts/check-version.cjs
+      - run: npm ci
+      - run: npm run build
+
+      - name: Service-account key
         env:
-          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: |
-          test -n "$SA" || { echo "::error::Secret FIREBASE_SERVICE_ACCOUNT is not set (see README)."; exit 1; }
-          printf '%s' "$SA" > "$RUNNER_TEMP/sa.json"
-          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" npx --yes firebase-tools@13.29.1 deploy --only hosting --non-interactive
-          rm -f "$RUNNER_TEMP/sa.json"
+          if [ -z "$KEY" ]; then echo "::error::Secret FIREBASE_SERVICE_ACCOUNT is not set in this repo (Settings > Secrets and variables > Actions). Paste the same service-account JSON as in the app repo."; exit 1; fi
+          printf '%s' "$KEY" > "$RUNNER_TEMP/key.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/key.json" >> "$GITHUB_ENV"
+          echo "PROJECT=$(node -p "require('$RUNNER_TEMP/key.json').project_id")" >> "$GITHUB_ENV"
+
+      - name: Publish to Firebase Hosting
+        run: |
+          npx --yes firebase-tools@13.29.1 deploy --only hosting --project "$PROJECT" --non-interactive --message "v$(node -p "require('./package.json').version")"
+          echo "Live at https://$PROJECT.web.app" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Tag v<version>
+        run: |
+          v="v$(node -p "require('./package.json').version")"
+          if git ls-remote --exit-code --tags origin "refs/tags/$v" >/dev/null; then echo "$v already tagged"; else git tag "$v" && git push origin "$v"; fi
+
+      - name: Remove key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/key.json"
