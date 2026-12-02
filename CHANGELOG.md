@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.2.1, December 2, 2026
+### Changed
+- Added `package-lock.json` (the publish workflow installs exact versions with `npm ci`, as in Gymography).
+
 ## v0.2.0, December 2, 2026
 ### Changed
 - The web app (PWA) v0.6.0 from the app repo is now in `public/app`: open https://splitmitra-77f01.web.app/app (installable). `/app` without a slash opens it too.
