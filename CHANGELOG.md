@@ -1,6 +1,12 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.5.0, December 3, 2026
+### Changed
+- The site now uses Urbanist, the same font as the app, in lighter weights for a cleaner look.
+- The phone pictures are now screenshots of the real app in its new look.
+- Web app updated to v0.9.0 (new look, all five split types).
+
 ## v0.4.0, December 2, 2026
 ### Changed
 - New, more professional home page: a stronger top section with two phones showing the new app look, a strip of three numbers, three feature sections with real app screens (Add a bill, Settle up, My spending), How it works, languages, pricing, FAQ, a closing Google Play section and a full footer.

@@ -9,5 +9,5 @@
 # Project notes
 - React 19 + Vite + TypeScript, no router library: `src/main.tsx` picks the page from the path (/, /privacy, /terms, /delete-account).
 - Firebase Hosting (`firebase.json`): `/app/**` → the web app, everything else → `index.html`.
-- Colours from the logo: green #27A66F (dark #1E7F55 for text and buttons), orange #FDA51F. Fonts: Montserrat headings, Inter body, Noto Sans for Malayalam, Tamil, Hindi.
+- Colours from the logo: green #27A66F (dark #1E7F55 for text and buttons), orange #FDA51F. Font: Urbanist (the app's font, owner's choice Dec 2026), Noto Sans for Malayalam, Tamil, Hindi. App screens in public/img/screens are taken from the real app (app repo: `cd web && npm run preview-screens`).
 - Checks before pushing: `npm run build` (type check + build) and `npm run check:version`.

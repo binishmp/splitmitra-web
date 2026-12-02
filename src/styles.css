@@ -1,18 +1,18 @@
-/* SplitMitra website (new design, Dec 2026). Colours from the logo: green #27A66F (dark #1E7F55 for text and buttons), orange #FDA51F. */
+/* SplitMitra website (new design, Dec 2026; font Urbanist, the app's font). Colours from the logo: green #27A66F (dark #1E7F55 for text and buttons), orange #FDA51F. */
 :root {
   --green: #27A66F; --green-dark: #1E7F55; --green-deep: #145C3D; --orange: #FDA51F; --orange-text: #8A4B00;
   --ink: #17211C; --body: #45514B; --muted: #6B7771; --line: #E6EBE8; --mint: #F5F8F6; --mint-2: #E3F4EC; --peach: #FFF3DF;
   --night: #0F1713;
-  --head: Montserrat, Inter, system-ui, sans-serif;
+  --head: Urbanist, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
+body { margin: 0; font-family: Urbanist, system-ui, sans-serif; font-weight: 500; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
 a { color: var(--green-dark); text-decoration: none; } a:hover { color: var(--green-deep); }
 img { max-width: 100%; }
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
 .ml { font-family: 'Noto Sans Malayalam', sans-serif; } .ta { font-family: 'Noto Sans Tamil', sans-serif; } .hi { font-family: 'Noto Sans Devanagari', sans-serif; }
-h1, h2 { font-family: var(--head); font-weight: 800; letter-spacing: -.025em; margin: 0; }
+h1, h2 { font-family: var(--head); font-weight: 700; letter-spacing: -.02em; margin: 0; }
 h1 { font-size: clamp(38px, 5.6vw, 56px); line-height: 1.05; }
 h1 em { font-style: normal; color: var(--green-dark); }
 h2 { font-size: clamp(30px, 4vw, 42px); line-height: 1.1; }
@@ -26,7 +26,7 @@ h3 { margin: 0; font-size: 20px; }
 .top .wrap { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); }
 .brand img { width: 36px; height: 36px; }
-.brand span { font-family: var(--head); font-size: 21px; font-weight: 800; letter-spacing: -.02em; }
+.brand span { font-family: var(--head); font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
 .nav { display: flex; gap: 32px; font-size: 15px; font-weight: 500; }
 .nav a { color: var(--body); padding: 10px 0; } .nav a:hover { color: var(--green-dark); }
 .top-btns { display: flex; gap: 10px; }
@@ -66,7 +66,7 @@ h3 { margin: 0; font-size: 20px; }
 .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); padding-top: 40px; padding-bottom: 40px; }
 .stats-grid div { display: flex; flex-direction: column; gap: 4px; padding: 0 24px; border-right: 1px solid var(--line); color: var(--body); }
 .stats-grid div:last-child { border-right: 0; }
-.stats-grid b { font-family: var(--head); font-size: 34px; font-weight: 800; color: var(--green-dark); letter-spacing: -.02em; }
+.stats-grid b { font-family: var(--head); font-size: 34px; font-weight: 700; color: var(--green-dark); letter-spacing: -.02em; }
 
 /* sections */
 .sec { padding: 112px 0; } .sec.mint { background: var(--mint); }
@@ -85,7 +85,7 @@ h3 { margin: 0; font-size: 20px; }
 .steps { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .steps li { padding: 32px; display: flex; flex-direction: column; gap: 12px; }
 .steps p { margin: 0; color: var(--body); line-height: 1.6; }
-.num { font-family: var(--head); font-size: 44px; font-weight: 800; color: #CFE7DA; } .num.o { color: #FFE1B0; }
+.num { font-family: var(--head); font-size: 44px; font-weight: 700; color: #CFE7DA; } .num.o { color: #FFE1B0; }
 .lang-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: center; }
 .lang-head { display: flex; flex-direction: column; gap: 16px; }
 .langs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -97,8 +97,8 @@ h3 { margin: 0; font-size: 20px; }
 .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .plan { padding: 32px; display: flex; flex-direction: column; gap: 18px; position: relative; border-radius: 20px; }
 .plan h3 { font-size: 18px; }
-.amount { font-family: var(--head); font-size: 44px; font-weight: 800; padding-bottom: 18px; border-bottom: 1px solid #EDF1EF; }
-.amount small { font-family: Inter, sans-serif; font-size: 16px; font-weight: 500; color: var(--muted); }
+.amount { font-family: var(--head); font-size: 44px; font-weight: 700; padding-bottom: 18px; border-bottom: 1px solid #EDF1EF; }
+.amount small { font-family: var(--head); font-size: 16px; font-weight: 500; color: var(--muted); }
 .plan ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; color: #2B3530; }
 .plan li { display: flex; gap: 10px; align-items: flex-start; }
 .plan.dark { background: var(--ink); color: #fff; }

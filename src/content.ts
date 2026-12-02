@@ -25,10 +25,10 @@ export const FEATURE_ROWS: { eyebrow: string; title: string; text: string; point
     img: '/img/screens/add.webp', alt: 'The Add expense screen', tint: 'warm', crop: 520 },
   { eyebrow: 'Settle up', title: 'Pay back with any UPI app.', text: 'Tap Pay and Google Pay, PhonePe or Paytm opens with the amount ready. The money goes straight to your friend. SplitMitra never holds it.',
     points: ['Fewest payments: debts are simplified for you', 'Paid in cash or in parts? Record it in one tap', 'A ready WhatsApp reminder for friends who owe you'],
-    img: '/img/screens/settle.webp', alt: 'The Settle up screen with Pay with UPI', tint: 'green', crop: 370 },
+    img: '/img/screens/settle.webp', alt: 'The Settle up screen', tint: 'green', crop: 380 },
   { eyebrow: 'My spending', title: 'See where your money goes.', text: 'Your own spending and your share of every group bill, by month or by year, in one chart.',
     points: ['Scan a shop bill to add it in seconds', 'Only you see your personal spending'],
-    img: '/img/screens/spending.webp', alt: 'The My spending chart', tint: 'blue', crop: 520 },
+    img: '/img/screens/spending.webp', alt: 'The My spending chart', tint: 'blue', crop: 560 },
 ];
 
 export const STEPS: { title: string; text: string }[] = [
