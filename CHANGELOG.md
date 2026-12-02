@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.3.2, December 2, 2026
+### Changed
+- The Google Play button now says "Get it on Google Play" and links to the Play Store page (no more "Coming soon").
+
 ## v0.3.1, December 2, 2026
 ### Changed
 - Web app updated to v0.8.0 (new Add expense, item by item split, Year and Month filters).

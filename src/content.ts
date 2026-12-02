@@ -1,7 +1,7 @@
 /** Everything on the site that the owner may want to change, in one place. */
 export const SITE = {
   name: 'SplitMitra',
-  playUrl: '',            // the Google Play link, once the app is live (empty = "Coming soon to Google Play")
+  playUrl: 'https://play.google.com/store/apps/details?id=com.splitmitra.app',   // Google Play page (the app's package id; it opens once the app is published)
   webAppUrl: '/app',      // the web app (PWA), copied from the app repo into public/app
   supportEmail: '',       // shown in the footer and on the legal pages (empty = hidden)
   legalUpdated: '22 November 2026',

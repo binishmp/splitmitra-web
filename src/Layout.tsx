@@ -36,12 +36,10 @@ export function Footer() {
   );
 }
 
-/** "Get it on Google Play" while the app is live, "Coming soon to Google Play" before. */
+/** "Get it on Google Play", linking to the Play Store page. */
 export function PlayButton({ className }: { className: string }) {
   const icon = <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M5 3l14 9-14 9z" /></svg>;
-  return SITE.playUrl
-    ? <a className={`btn ${className}`} href={SITE.playUrl}>{icon}Get it on Google Play</a>
-    : <span className={`btn ${className}`} aria-disabled="true">{icon}Coming soon to Google Play</span>;
+  return <a className={`btn ${className}`} href={SITE.playUrl}>{icon}Get it on Google Play</a>;
 }
 
 export const Page = ({ children, home }: { children: ReactNode; home?: boolean }) => <><Header home={home} /><main>{children}</main><Footer /></>;
