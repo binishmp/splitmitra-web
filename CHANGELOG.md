@@ -1,6 +1,11 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.3.0, December 2, 2026
+### Added
+- Shared group page at /g/<code>: friends see the bills, who pays whom and their own share in any browser, with no sign-in and no UPI. Search engines are told not to list these pages.
+- Web app updated to v0.7.0 (add people, invite card, share as a link).
+
 ## v0.2.1, December 2, 2026
 ### Changed
 - Added `package-lock.json` (the publish workflow installs exact versions with `npm ci`, as in Gymography).
