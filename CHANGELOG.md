@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.1, December 3, 2026
+### Changed
+- The web app is updated to v0.10.1: the same header and ☰ menu on every page.
+
 ## v0.6.0, December 3, 2026
 ### Changed
 - Pricing now matches the app: your first group is free forever; later groups need a Trip Pass (₹49 once per group) when the trip ends; Pro is ₹199 once. New FAQ answers about Trip Pass and subscriptions, and the Terms say the same.
