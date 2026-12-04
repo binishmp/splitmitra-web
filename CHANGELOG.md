@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.4, December 5, 2026
+### Changed
+- The web app is updated to v0.12.0: two-tone icons, new categories, currency, reminder card, fixed headers.
+
 ## v0.6.3, December 4, 2026
 ### Changed
 - The web app is updated to v0.11.0: the new layout (Home, group types, Trip guide, shorter Add expense, more than one payer, archive, charts).
