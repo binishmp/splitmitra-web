@@ -6,8 +6,10 @@ import { Footer } from '../Layout';
 /** The copy the app writes to shares/{token} (see shareCopy in the app repo). Amounts are whole paise. */
 type Copy = {
   v: 1; group: string; type: string; updatedMs: number; sharedBy: string;
-  people: { key: string; name: string; balance: number }[];
+  people: { key: string; name: string; balance: number; paid?: number }[];
   payments: { from: string; to: string; amount: number }[];
+  /** The group needs a Trip Pass it does not have yet: no balances or payments in the copy, only what each person paid. */
+  locked?: boolean; total?: number;
   bills: { dateKey: string; desc: string; amount: number; paidBy: string; settle?: boolean }[];
 };
 
@@ -67,23 +69,37 @@ export default function SharedGroup({ token }: { token: string }) {
 
     <section className="share-card" aria-labelledby="who">
       <h2 id="who">Who are you?</h2>
-      <div className="chips" role="radiogroup" aria-labelledby="who">
-        {copy.people.map(p => <button key={p.key} role="radio" aria-checked={me === p.key} className={me === p.key ? 'chip on' : 'chip'} onClick={() => pick(p.key)}>{p.name}</button>)}
-      </div>
-      {me ? (
+      <label className="pick"><span className="small">Your name</span>
+        <select value={me ?? ''} onChange={e => pick(e.target.value)} aria-labelledby="who">
+          <option value="" disabled>Pick your name</option>
+          {copy.people.map(p => <option key={p.key} value={p.key}>{p.name}</option>)}
+        </select>
+      </label>
+      {me && copy.locked ? (
+        <div className="headline"><b>{name(me)} paid {rupees(copy.people.find(p => p.key === me)?.paid ?? 0)}</b>
+          <span>Who pays whom is shown when the trip ends.</span></div>
+      ) : me ? (
         <div className={meBal > 0 ? 'headline get' : meBal < 0 ? 'headline pay' : 'headline'}>
           {meBal === 0 ? <b>{name(me)} is all settled up</b> : meBal > 0 ? <b>{name(me)} gets back {rupees(meBal)}</b> : <b>{name(me)} pays {rupees(meBal)}</b>}
           {mine.map((p, i) => <span key={i}>{p.from === me ? `Pay ${name(p.to)} ${rupees(p.amount)}` : `${name(p.from)} pays you ${rupees(p.amount)}`}</span>)}
         </div>
-      ) : <p className="small">Tap your name to see your share.</p>}
+      ) : <p className="small">Pick your name to see your share.</p>}
     </section>
 
+    {copy.locked ? (
+    <section className="share-card" aria-labelledby="all">
+      <h2 id="all">Each person paid</h2>
+      <ul className="list">{copy.people.map(p => <li key={p.key}><span>{p.name}</span><b>{rupees(p.paid ?? 0)}</b></li>)}</ul>
+      <p className="note">Trip total {rupees(copy.total ?? 0)}. Who pays whom is shown when the admin ends the trip in {SITE.name}.</p>
+    </section>
+    ) : (
     <section className="share-card" aria-labelledby="all">
       <h2 id="all">Who pays whom</h2>
       {copy.payments.length === 0 ? <p className="small">Everyone is settled up.</p> :
         <ul className="list">{copy.payments.map((p, i) => <li key={i}><span>{name(p.from)} → {name(p.to)}</span><b>{rupees(p.amount)}</b></li>)}</ul>}
       <p className="note">Pay with any UPI app or cash. Then ask someone in the group to mark it as paid in {SITE.name}.</p>
     </section>
+    )}
 
     <section className="share-card" aria-labelledby="bills">
       <h2 id="bills">Bills</h2>

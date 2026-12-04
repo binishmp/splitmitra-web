@@ -1,6 +1,11 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.2, December 4, 2026
+### Changed
+- Shared group page: a group still waiting for its Trip Pass shows each person paid and the trip total, not who pays whom (that is what the pass unlocks, as in the app).
+- "Who are you?" is a dropdown now, not chips.
+
 ## v0.6.1, December 3, 2026
 ### Changed
 - The web app is updated to v0.10.1: the same header and ☰ menu on every page.
