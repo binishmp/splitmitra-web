@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.3, December 4, 2026
+### Changed
+- The web app is updated to v0.11.0: the new layout (Home, group types, Trip guide, shorter Add expense, more than one payer, archive, charts).
+
 ## v0.6.2, December 4, 2026
 ### Changed
 - Shared group page: a group still waiting for its Trip Pass shows each person paid and the trip total, not who pays whom (that is what the pass unlocks, as in the app).

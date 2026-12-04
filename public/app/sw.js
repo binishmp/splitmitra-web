@@ -1,6 +1,6 @@
 /* SplitMitra web app service worker: keeps the app's files so it opens fast and offline (data comes from Firestore, which keeps its own copy).
    New build = new file names; the page is always asked from the network first so an update shows on the next open. */
-const CACHE = 'sm-app-0.10.1-mx760nqt';
+const CACHE = 'sm-app-0.11.0-mx9aqruw';
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(['/app', '/app/manifest.webmanifest', '/app/icon-192.png', '/app/icon-512.png', '/app/apple-touch-icon.png', '/app/favicon.svg'])).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('sm-app-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
