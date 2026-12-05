@@ -21,6 +21,7 @@ function Privacy() {
       <li><b>Your UPI ID</b>, if you add one, so friends can pay you back.</li>
       <li><b>What you and your groups type in:</b> group names, expenses, amounts, dates, notes and settle-ups.</li>
       <li><b>A notification address</b> for your phone, if you allow notifications.</li>
+      <li><b>Which app you use</b> (Android or web), its version and when you last opened it, so we can ask old apps to update.</li>
       <li><b>Purchases</b> of Trip Pass or Pro: what was bought and when. Card and bank details are handled by Google Play or the payment provider; we never see or store them.</li>
     </ul>
     <h2>What we do not do</h2>
@@ -30,7 +31,7 @@ function Privacy() {
       <li>{SITE.name} never holds or moves your money. Settle-up opens your own UPI app.</li>
     </ul>
     <h2>Who can see your data</h2>
-    <p>People in a group see that group's members, expenses and balances. Your personal expenses are visible only to you. Data is stored with Google Firebase.</p>
+    <p>People in a group see that group's members, expenses and balances. Your personal expenses are visible only to you. The {SITE.name} team's admins can see your profile (name, Gmail, app version, plan) to help you and to block misuse; they cannot see your groups or personal expenses. Data is stored with Google Firebase.</p>
     <h2>Your choices</h2>
     <p>You can change your name and UPI ID in the app, leave a group when you are settled up, and delete your account at any time (see <a href="/delete-account">Delete my account</a>). Questions: {contact}.</p>
   </>;
@@ -45,10 +46,10 @@ function Terms() {
     <h2>Your responsibilities</h2>
     <ul>
       <li>Enter amounts honestly. Balances are only as correct as what the group types in.</li>
-      <li>Do not use the app for anything illegal or to harass others.</li>
+      <li>Do not use the app for anything illegal or to harass others. We may block accounts that misuse the app.</li>
     </ul>
     <h2>Paid extras</h2>
-    <p>Your first group is free. Trip Pass (once per group) and Pro (once, for every group) are one-time purchases through Google Play that unlock who pays whom and settle-up in later groups. Adding bills stays free. Refunds follow the rules of the store you paid through.</p>
+    <p>Your first group is free, once per Gmail (deleting and making a new account does not give a new one). Trip Pass (once per group) and Pro (once, for every group) are one-time purchases through Google Play that unlock who pays whom and settle-up in later groups. Adding bills stays free. Refunds follow the rules of the store you paid through.</p>
     <h2>Changes</h2>
     <p>We may update these terms; the app will ask you to accept important changes. Questions: {contact}.</p>
   </>;
@@ -66,6 +67,8 @@ function Delete() {
     <p>Write to {contact} from the Gmail address you sign in with, and ask us to delete your account.</p>
     <h2>What is deleted</h2>
     <p>Your profile (name, photo, UPI ID), your personal expenses and your notification settings are deleted. Please settle up before deleting, so your friends' balances stay correct.</p>
+    <h2>What we keep</h2>
+    <p>Your bills stay in your groups, so your friends' balances stay correct. If you used your free group, we keep only your Gmail and the note "free group used", nothing else, so the free group is given once per Gmail. If your account was blocked, the block stays.</p>
   </>;
 }
 

@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.5, December 5, 2026
+### Changed
+- Privacy, Terms and Delete account pages: app version is saved, admins can see profiles and block misuse, one free group per Gmail (we keep only the Gmail and "free group used").
+
 ## v0.6.4, December 5, 2026
 ### Changed
 - The web app is updated to v0.12.0: two-tone icons, new categories, currency, reminder card, fixed headers.
