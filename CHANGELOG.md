@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.7, December 5, 2026
+### Changed
+- Web app v0.14.3: Round 13 (group page, settle up, member icons, Fuel, My spending tabs, friendly notifications).
+
 ## v0.6.6, December 5, 2026
 ### Changed
 - Web app v0.13.2: new login, admin area, maintenance mode, force update, blocking, one free group per Gmail.
