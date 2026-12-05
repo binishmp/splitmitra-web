@@ -1,6 +1,10 @@
 # Changelog
 Every change bumps the version (`npm run bump -- patch|minor|major`) and replaces the placeholder line below its heading.
 
+## v0.6.6, December 5, 2026
+### Changed
+- Web app v0.13.2: new login, admin area, maintenance mode, force update, blocking, one free group per Gmail.
+
 ## v0.6.5, December 5, 2026
 ### Changed
 - Privacy, Terms and Delete account pages: app version is saved, admins can see profiles and block misuse, one free group per Gmail (we keep only the Gmail and "free group used").
